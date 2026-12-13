@@ -4,6 +4,7 @@ import { getGuideBySlug, GUIDES } from '@/data/guides';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { getOriginalMain, getOriginalJsonLd } from '@/lib/getPageContent';
+import { buildHreflangAlternates } from '@/lib/seo';
 
 interface PageProps {
   params: {
@@ -32,6 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description,
     alternates: {
       canonical: canonicalUrl,
+      languages: buildHreflangAlternates(`guides/${params.slug}/`),
     },
     openGraph: {
       title,

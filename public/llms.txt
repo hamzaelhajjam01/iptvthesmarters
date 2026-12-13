@@ -94,6 +94,7 @@ IPTV Smarters Pro and The Smarters IPTV service operate natively across all mode
 - Setup on Samsung & LG Smart TVs: https://thesmartersiptv.com/guides/iptv-smarters-pro-on-samsung-lg-smart-tvs/
 - Setup on Windows PC & Mac: https://thesmartersiptv.com/guides/iptv-smarters-pro-for-pc-mac-setup/
 - Sideload on Android Box & Shield: https://thesmartersiptv.com/guides/iptv-smarters-pro-on-android-box-nvidia-shield/
+- Setup on Google TV, Chromecast & Apple TV 4K: https://thesmartersiptv.com/guides/iptv-smarters-pro-google-tv-chromecast-apple-tv/
 
 ### Multilingual Portals (11 Languages):
 - French (Français): https://thesmartersiptv.com/fr/

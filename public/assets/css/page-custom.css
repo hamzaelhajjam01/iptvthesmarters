@@ -1,8 +1,8 @@
 
       .hero-fade-up {
-        opacity: 0;
-        transform: translateY(18px);
-        animation: heroFadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        opacity: 1;
+        transform: translateY(10px);
+        animation: heroFadeUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
       }
       @keyframes heroFadeUp {
         to {

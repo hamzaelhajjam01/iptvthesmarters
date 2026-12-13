@@ -4,7 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { getOriginalMain } from '@/lib/getPageContent';
+import { getOriginalMain, getOriginalJsonLd } from '@/lib/getPageContent';
+import { getOriginalMeta } from '@/lib/seo';
 
 interface PageProps {
   params: {
@@ -26,20 +27,39 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     .split('-')
     .map(w => w.charAt(0).toUpperCase() + w.slice(1))
     .join(' ');
+  const originalMeta = getOriginalMeta(`products/${params.slug}/index.html`);
+  const title = originalMeta.title || `${formattedTitle} | IPTV Smarters Pro`;
+  const description =
+    originalMeta.description ||
+    `Complete technical overview, hardware specifications, and setup instructions for ${formattedTitle}.`;
+  const canonicalUrl = `https://thesmartersiptv.com/products/${params.slug}/`;
 
   return {
-    title: `${formattedTitle} | IPTV Smarters Pro`,
-    description: `Complete technical overview, hardware specifications, and setup instructions for ${formattedTitle}.`,
+    title,
+    description,
     alternates: {
-      canonical: `https://thesmartersiptv.com/products/${params.slug}/`,
+      canonical: canonicalUrl,
+    },
+    openGraph: {
+      title,
+      description,
+      url: canonicalUrl,
+      images: ['/og-image.jpg'],
     },
   };
 }
 
 export default function ProductDetailPage({ params }: PageProps) {
   const mainHtml = getOriginalMain(`products/${params.slug}/index.html`);
+  const originalJsonLd = getOriginalJsonLd(`products/${params.slug}/index.html`);
   return (
     <>
+      {originalJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(originalJsonLd) }}
+        />
+      )}
       <Header currentLang="en" />
       <main className="flex-1" dangerouslySetInnerHTML={{ __html: mainHtml }} />
       <Footer currentLang="en" />

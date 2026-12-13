@@ -4,6 +4,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { LOCALES } from '@/data/locales';
 import { getOriginalMain } from '@/lib/getPageContent';
+import { buildHreflangAlternates, getOriginalMeta, OG_LOCALE_MAP } from '@/lib/seo';
 
 interface PageProps {
   params: {
@@ -19,11 +20,30 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const currentLocale = LOCALES[params.lang] || LOCALES.en;
+  const originalMeta = getOriginalMeta(`${params.lang}/guides/index.html`);
+  const title =
+    originalMeta.title ||
+    `IPTV Smarters Pro Setup Guides (${currentLocale.name}) — Firestick, Smart TV, Android & iOS`;
+  const description =
+    originalMeta.description ||
+    'Step-by-step installation guides for IPTV Smarters Pro on Amazon Firestick, Samsung & LG Smart TV, Android, Windows, Mac, iOS, and Apple TV.';
+  const canonicalUrl = `https://thesmartersiptv.com/${params.lang}/guides/`;
+
   return {
-    title: `IPTV Smarters Pro Setup Guides (${currentLocale.name}) — Firestick, Smart TV, Android & iOS`,
-    description: 'Step-by-step installation guides for IPTV Smarters Pro on Amazon Firestick, Samsung & LG Smart TV, Android, Windows, Mac, iOS, and Apple TV.',
+    title,
+    description,
     alternates: {
-      canonical: `https://thesmartersiptv.com/${params.lang}/guides/`,
+      canonical: canonicalUrl,
+      languages: buildHreflangAlternates('guides/'),
+    },
+    openGraph: {
+      type: 'website',
+      locale: OG_LOCALE_MAP[params.lang] || 'en_US',
+      url: canonicalUrl,
+      siteName: 'IPTV Smarters Pro',
+      title,
+      description,
+      images: ['/og-image.jpg'],
     },
   };
 }

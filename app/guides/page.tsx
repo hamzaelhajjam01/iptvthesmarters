@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import guidesData from '@/components/guides/guidesData.json';
+import { buildHreflangAlternates } from '@/lib/seo';
 
 export const metadata: Metadata = {
   title: 'IPTV Smarters Pro Setup Guides & Tutorials (2026 Edition)',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
     'iptv smarters pro guides, iptv firestick tutorial, xtream codes setup, iptv smarters smart tv, fix iptv buffering',
   alternates: {
     canonical: 'https://thesmartersiptv.com/guides/',
+    languages: buildHreflangAlternates('guides/'),
   },
   openGraph: {
     type: 'website',

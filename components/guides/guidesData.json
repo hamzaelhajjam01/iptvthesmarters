@@ -1,5 +1,18 @@
 [
   {
+    "category": "devices",
+    "searchTitle": "iptv smarters pro on google tv, chromecast & apple tv 4k (2026 guide)",
+    "href": "/guides/iptv-smarters-pro-google-tv-chromecast-apple-tv/",
+    "img": "/assets/images/guides/iptv-smarters-pro-google-tv-chromecast-apple-tv.svg",
+    "alt": "IPTV Smarters Pro guide visual banner for Google TV, Chromecast and Apple TV 4K Setup",
+    "badge": "Google TV & Apple TV",
+    "tag": "Devices",
+    "readingTime": "7 min",
+    "updatedDate": "December 13, 2026",
+    "title": "IPTV Smarters Pro on Google TV, Chromecast & Apple TV 4K (2026 Guide)",
+    "desc": "Step-by-step setup guide for IPTV Smarters Pro on Google TV, Chromecast with Google TV, and Apple TV 4K using Xtream Codes API and Smarters Player Lite."
+  },
+  {
     "category": "iptv services",
     "searchTitle": "what is iptv? a beginner's guide",
     "href": "/guides/what-is-iptv/",

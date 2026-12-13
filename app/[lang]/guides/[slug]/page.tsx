@@ -4,7 +4,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { LOCALES } from '@/data/locales';
 import { getGuideBySlug, GUIDES } from '@/data/guides';
-import { getOriginalMain, getOriginalJsonLd } from '@/lib/getPageContent';
+import { getOriginalMain } from '@/lib/getPageContent';
+import { buildHreflangAlternates, OG_LOCALE_MAP } from '@/lib/seo';
 
 export const viewport: Viewport = {
   themeColor: '#0a0a0c',
@@ -45,11 +46,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: localizedDesc,
     alternates: {
       canonical: canonicalUrl,
+      languages: buildHreflangAlternates(`guides/${params.slug}/`),
     },
     openGraph: {
       title,
       description: localizedDesc,
       url: canonicalUrl,
+      locale: OG_LOCALE_MAP[params.lang] || 'en_US',
       type: 'article',
       images: ['/og-image.jpg'],
     },
@@ -69,9 +72,8 @@ export default function LocalizedGuidePage({ params }: PageProps) {
   const localizedDesc =
     guide?.translations?.[params.lang]?.desc || guide?.desc || '';
   const mainHtml = getOriginalMain(`${params.lang}/guides/${params.slug}/index.html`);
-  const originalJsonLd = getOriginalJsonLd(`${params.lang}/guides/${params.slug}/index.html`);
 
-  const fallbackJsonLd = {
+  const localizedJsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       {
@@ -119,7 +121,7 @@ export default function LocalizedGuidePage({ params }: PageProps) {
     ],
   };
 
-  const jsonLd = originalJsonLd || fallbackJsonLd;
+  const jsonLd = localizedJsonLd;
 
   return (
     <>
