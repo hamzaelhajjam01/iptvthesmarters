@@ -3,7 +3,8 @@ import { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { LOCALES } from '@/data/locales';
-import { getOriginalMain } from '@/lib/getPageContent';
+import { getOriginalMain, getOriginalJsonLd } from '@/lib/getPageContent';
+import { buildHreflangAlternates, getOriginalMeta, OG_LOCALE_MAP } from '@/lib/seo';
 
 interface PageProps {
   params: {
@@ -13,25 +14,55 @@ interface PageProps {
 
 export async function generateStaticParams() {
   return Object.keys(LOCALES)
-    .filter(lang => lang !== 'en')
-    .map(lang => ({ lang }));
+    .filter((lang) => lang !== 'en')
+    .map((lang) => ({ lang }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const currentLocale = LOCALES[params.lang] || LOCALES.en;
+  const originalMeta = getOriginalMeta(`${params.lang}/products/index.html`);
+  const title = originalMeta.title || `IPTV Smarters Pro Products (${currentLocale.name})`;
+  const description =
+    originalMeta.description ||
+    `IPTV Smarters Pro products information in ${currentLocale.name}.`;
+  const canonicalUrl = `https://thesmartersiptv.com/${params.lang}/products/`;
+
   return {
-    title: `IPTV Solutions & Knowledge Base (${currentLocale.name}) | IPTV Smarters Pro`,
-    description: `Curated directory of IPTV topics, hardware video encoders, compatible player applications, and troubleshooting guides.`,
+    title,
+    description,
     alternates: {
-      canonical: `https://thesmartersiptv.com/${params.lang}/products/`,
+      canonical: canonicalUrl,
+      languages: buildHreflangAlternates('products/'),
+    },
+    openGraph: {
+      type: 'website',
+      locale: OG_LOCALE_MAP[params.lang] || 'en_US',
+      url: canonicalUrl,
+      siteName: 'IPTV Smarters Pro',
+      title,
+      description,
+      images: ['/og-image.jpg'],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/og-image.jpg'],
     },
   };
 }
 
 export default function LocalizedProductsPage({ params }: PageProps) {
   const mainHtml = getOriginalMain(`${params.lang}/products/index.html`);
+  const originalJsonLd = getOriginalJsonLd(`${params.lang}/products/index.html`);
   return (
     <>
+      {originalJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(originalJsonLd) }}
+        />
+      )}
       <Header currentLang={params.lang} />
       <main className="flex-1" dangerouslySetInnerHTML={{ __html: mainHtml }} />
       <Footer currentLang={params.lang} />

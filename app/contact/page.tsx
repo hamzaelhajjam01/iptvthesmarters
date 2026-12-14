@@ -1,3 +1,4 @@
+import { buildHreflangAlternates } from '@/lib/seo';
 import React from 'react';
 import { Metadata } from 'next';
 import Header from '@/components/Header';
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
     'contact iptv smarters, iptv smarters support, iptv whatsapp support, iptv customer service, iptv smarters help',
   alternates: {
     canonical: 'https://thesmartersiptv.com/contact/',
+    languages: buildHreflangAlternates('contact/'),
   },
   openGraph: {
     type: 'website',

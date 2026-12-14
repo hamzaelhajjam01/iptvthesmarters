@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إعداد المشغل الخارجي (VLC وMX Player) وVPN في IPTV Smarters Pro (2026) | IPTV Smarters Pro</title>
+    <meta name="description" content="طريقة ربط مشغل VLC أو MX Player كمشغل خارجي في IPTV Smarters Pro وضبط VPN عبر بروتوكول WireGuard لمنع التقطيع وتقييد مزود الإنترنت.">
+    <link rel="canonical" href="https://thesmartersiptv.com/ar/guides/iptv-smarters-pro-external-player-vlc-vpn-setup/">
+  </head>
+  <body class="bg-black text-white">
+    <main class="flex-1">
+        <div class="bg-zinc-950 min-h-screen">
+          <div class="relative pt-32 pb-16 md:pt-40 md:pb-24 border-b border-zinc-900 overflow-hidden">
+            <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-blue-500/5 rounded-full blur-[120px] pointer-events-none -z-10 translate-x-1/2 -translate-y-1/2"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+              <a href="/ar/guides/" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-zinc-500 hover:text-zinc-300 transition-colors mb-8 group"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>العودة إلى قاعدة المعرفة</a>
+              <div class="flex items-center gap-4 mb-6 flex-wrap">
+                <span class="inline-flex px-3 py-1 bg-blue-500/10 text-blue-400 border-blue-500/20 text-[10px] font-bold uppercase tracking-widest rounded-full">حل المشاكل</span>
+                <div class="flex items-center gap-2 text-xs font-medium text-zinc-400"><span>7 دقائق للقراءة</span></div>
+                <div class="flex items-center gap-2 text-xs font-medium text-zinc-400"><span>تم التحديث في 14 ديسمبر 2026</span></div>
+              </div>
+              <h1 class="reveal-on-scroll text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-8 tracking-tight max-w-4xl is-visible">إعداد المشغل الخارجي (VLC وMX Player) وVPN في IPTV Smarters Pro (2026)</h1>
+              <p class="text-lg md:text-xl text-zinc-400 leading-relaxed max-w-3xl mb-8">عالج تقطيع قنوات 4K HEVC ومشاكل تزامن الصوت وتقييد سرعة الإنترنت أثناء المباريات باستخدام VLC وMX Player وVPN.</p>
+              <div class="flex items-center gap-3 text-sm text-zinc-300 font-medium mb-12">
+                <div class="flex flex-col"><span>تمت المراجعة بواسطة فريق IPTV Smarters Pro</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+              <div class="lg:col-span-8">
+                <details class="lg:hidden bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-4 mb-10">
+                  <summary class="text-white font-bold text-sm uppercase tracking-wider flex items-center justify-between cursor-pointer list-none">
+                    <span>المحتويات</span>
+                    <span class="text-zinc-500 text-xs">اضغط للتوسيع</span>
+                  </summary>
+                  <ul class="space-y-3 text-sm mt-4 pt-4 border-t border-zinc-800/50">
+                    <li><a href="#section-1" class="text-zinc-400 hover:text-blue-400 transition-colors">مقارنة: المشغل الداخلي مقابل VLC وMX Player</a></li>
+                    <li><a href="#section-2" class="text-zinc-400 hover:text-blue-400 transition-colors">طريقة تعيين VLC أو MX Player كمشغل خارجي</a></li>
+                    <li><a href="#section-3" class="text-zinc-400 hover:text-blue-400 transition-colors">ضبط VPN لتجاوز تقييد مزود الإنترنت (ISP Throttling)</a></li>
+                    <li><a href="#section-4" class="text-zinc-400 hover:text-blue-400 transition-colors">أفضل إعدادات التخزين المؤقت في VLC</a></li>
+                    <li><a href="#faq" class="text-zinc-400 hover:text-blue-400 transition-colors">الأسئلة الشائعة</a></li>
+                  </ul>
+                </details>
+                <div class="prose">
+                  <p>عند مواجهة تقطيع في البث المباشر أو أفلام 4K على <strong>IPTV Smarters Pro</strong>، هناك خطوتان تحلان أغلب المشاكل: استخدام <strong>مشغل خارجي (VLC أو MX Player)</strong> وتفعيل <strong>VPN ببروتوكول WireGuard</strong> لتجاوز تقييد مزود الخدمة.</p>
+                  <div class="heroui-callout not-prose" role="region" aria-label="IPTV Smarters Pro Recommendation">
+                    <div class="heroui-callout-inner">
+                      <div class="heroui-callout-header">
+                        <div class="heroui-callout-header-text">
+                          <span class="heroui-callout-chip"><span class="heroui-callout-chip-pulse" aria-hidden="true"></span>التوصية الأفضل</span>
+                          <h3 class="heroui-callout-title">تخلص من التقطيع مع سيرفرات 4K Anti-Freeze</h3>
+                        </div>
+                      </div>
+                      <p class="heroui-callout-desc">اربط تطبيقك مع <a href="/ar/pricing/">اشتراك IPTV Smarters Pro 4K</a> المدعوم بسيرفرات CDN بسرعة 20 Gbps وتقنية Anti-Freeze وتفعيل فوري لـ Xtream Codes.</p>
+                      <div class="heroui-callout-actions">
+                        <a href="/ar/pricing/" class="heroui-callout-btn"><span>عرض باقات 4K</span></a>
+                        <span class="heroui-callout-meta">تسليم فوري لبيانات Xtream Codes · استقرار 99.9%</span>
+                      </div>
+                    </div>
+                  </div>
+                  <h2 id="section-1" class="scroll-mt-32">مقارنة: المشغل الداخلي مقابل VLC وMX Player</h2>
+                  <table>
+                    <thead><tr><th>المشغل</th><th>الأفضل لـ</th><th>دعم 4K HEVC والصوت</th><th>التخزين المؤقت</th></tr></thead>
+                    <tbody><tr><td><strong>المشغل الداخلي الافتراضي</strong></td><td>التنقل السريع ودليل EPG</td><td>H.264 قياسي / HEVC أساسي</td><td>تخزين مؤقت ثابت</td></tr><tr><td><strong>VLC Media Player</strong></td><td>قنوات 4K HEVC ومزامنة الصوت</td><td>فك تشفير HW/SW كامل + AC3/DTS</td><td>قابل للتخصيص (1500–3000 ms)</td></tr><tr><td><strong>MX Player (Pro)</strong></td><td>أجهزة Android TV وFirestick</td><td>معالج HW+ متعدد الأنوية</td><td>استعادة سلسة للبث</td></tr></tbody>
+                  </table>
+                  <h2 id="section-2" class="scroll-mt-32">طريقة تعيين VLC أو MX Player كمشغل خارجي</h2>
+                  <ol><li><strong>تثبيت VLC أو MX Player:</strong> حمّل تطبيق <strong>VLC for Android</strong> أو <strong>MX Player</strong> من متجر جهازك.</li><li><strong>فتح الإعدادات:</strong> في الواجهة الرئيسية لـ IPTV Smarters Pro اضغط على أيقونة <strong>الإعدادات</strong> أعلى اليمين.</li><li><strong>إضافة المشغل الخارجي:</strong> اختر <strong>External Players</strong> ثم <strong>Add Player</strong> وحدد <strong>VLC</strong> أو <strong>MX Player</strong>.</li><li><strong>التخصيص:</strong> من <strong>Player Selection</strong> اختر المشغل الخارجي للأفلام والمسلسلات أو البث المباشر.</li></ol>
+                  <h2 id="section-3" class="scroll-mt-32">ضبط VPN لتجاوز تقييد مزود الإنترنت (ISP Throttling)</h2>
+                  <ol><li><strong>اكتشاف التقييد:</strong> إذا كان Netflix يعمل بدقة 4K بينما يتقطع IPTV وقت الذروة، فمزود الإنترنت يقيد بث IPTV.</li><li><strong>اختيار بروتوكول WireGuard:</strong> فعّل <strong>WireGuard</strong> داخل تطبيق VPN للحفاظ على أقصى سرعة.</li><li><strong>أقرب سيرفر:</strong> اتصل بأقرب خادم جغرافياً لإبقاء زمن الاستجابة أقل من 30 ms.</li><li><strong>تقسيم النفق (Split Tunneling):</strong> مرّر تطبيقي <strong>IPTV Smarters Pro</strong> و<strong>VLC</strong> فقط عبر الـ VPN.</li></ol>
+                  <h2 id="section-4" class="scroll-mt-32">أفضل إعدادات التخزين المؤقت في VLC</h2>
+                  <blockquote><strong>نصيحة احترافية:</strong> داخل VLC انتقل إلى <em>Settings &gt; Advanced &gt; Network Caching</em> واضبط القيمة على <strong>1500–3000 ms</strong> مع تفعيل تسريع العتاد تلقائياً.</blockquote>
+                </div>
+                <div id="faq" class="mt-16 pt-12 border-t border-zinc-900/50 scroll-mt-32">
+                  <h2 class="text-3xl font-bold text-white mb-8 tracking-tight">الأسئلة الشائعة</h2>
+                  <div class="space-y-6">
+                  <div class="reveal-on-scroll bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-3" id="faq-1">هل يتوقف دليل القنوات EPG عند استخدام VLC؟</h3>
+                    <p class="text-zinc-400 leading-relaxed">لا، يظل دليل القنوات EPG ظاهراً داخل IPTV Smarters Pro، لكن ميزة تعدد الشاشات تتطلب المشغل الداخلي.</p>
+                  </div>
+                  <div class="reveal-on-scroll bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-3" id="faq-2">هل يكفي VPN مجاني لتشغيل 4K؟</h3>
+                    <p class="text-zinc-400 leading-relaxed">غالباً ما تكون الشبكات المجانية مزدحمة وتزيد التقطيع؛ يفضل استخدام VPN سريع يدعم WireGuard.</p>
+                  </div>
+                  <div class="reveal-on-scroll bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-3" id="faq-3">أيهما أفضل على Firestick: VLC أم MX Player؟</h3>
+                    <p class="text-zinc-400 leading-relaxed">كلاهما ممتاز، ويتفوق VLC في دعم ملفات 4K HEVC/AC3 وإمكانية تعديل التخزين المؤقت للشبكة.</p>
+                  </div></div>
+                </div>
+              </div>
+              <aside class="hidden lg:block lg:col-span-4">
+                <div class="sticky top-28 space-y-6">
+                  <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-6">
+                    <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-4">المحتويات</h3>
+                    <ul class="space-y-3 text-sm">
+                      <li><a href="#section-1" class="text-zinc-400 hover:text-blue-400 transition-colors">مقارنة: المشغل الداخلي مقابل VLC وMX Player</a></li>
+                      <li><a href="#section-2" class="text-zinc-400 hover:text-blue-400 transition-colors">طريقة تعيين VLC أو MX Player كمشغل خارجي</a></li>
+                      <li><a href="#section-3" class="text-zinc-400 hover:text-blue-400 transition-colors">ضبط VPN لتجاوز تقييد مزود الإنترنت (ISP Throttling)</a></li>
+                      <li><a href="#section-4" class="text-zinc-400 hover:text-blue-400 transition-colors">أفضل إعدادات التخزين المؤقت في VLC</a></li>
+                      <li><a href="#faq" class="text-zinc-400 hover:text-blue-400 transition-colors">الأسئلة الشائعة</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </main>
+  </body></html>

@@ -1,3 +1,4 @@
+import { buildHreflangAlternates } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   description: 'Read the IPTV Smarters Pro 7-Day Money-Back Guarantee refund policy: transparent conditions covering verified technical faults our support team is unable to resolve.',
   alternates: {
     canonical: 'https://thesmartersiptv.com/refund/',
+    languages: buildHreflangAlternates('refund/'),
   },
   openGraph: {
     title: 'Refund Policy | IPTV Smarters Pro',

@@ -1,3 +1,4 @@
+import { buildHreflangAlternates } from '@/lib/seo';
 import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     'IPTV Smarters Pro features, 4k iptv streaming, anti freeze iptv, iptv smarters epg, catch up tv iptv, multi screen streaming',
   alternates: {
     canonical: 'https://thesmartersiptv.com/features/',
+    languages: buildHreflangAlternates('features/'),
   },
   openGraph: {
     type: 'website',

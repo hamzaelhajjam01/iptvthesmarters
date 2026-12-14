@@ -1,3 +1,4 @@
+import { buildHreflangAlternates } from '@/lib/seo';
 import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   keywords: 'IPTV Smarters Pro channels, live sports channels, movies cinema iptv, 4k iptv channels list, international iptv channels',
   alternates: {
     canonical: 'https://thesmartersiptv.com/channels/',
+    languages: buildHreflangAlternates('channels/'),
   },
   openGraph: {
     title: "IPTV Smarters Pro Channel List — What's Included",

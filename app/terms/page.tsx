@@ -1,3 +1,4 @@
+import { buildHreflangAlternates } from '@/lib/seo';
 import React from 'react';
 import type { Metadata, Viewport } from 'next';
 import Header from '@/components/Header';
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Review the comprehensive terms of service for IPTV Smarters Pro: subscription terms, one-time billing policy, device allocations, upgrade terms, and acceptable use.',
   alternates: {
     canonical: 'https://thesmartersiptv.com/terms/',
+    languages: buildHreflangAlternates('terms/'),
   },
   openGraph: {
     title: 'Terms of Service | IPTV Smarters Pro',

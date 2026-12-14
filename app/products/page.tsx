@@ -1,3 +1,4 @@
+import { buildHreflangAlternates } from '@/lib/seo';
 import React from 'react';
 import type { Metadata, Viewport } from 'next';
 import Header from '@/components/Header';
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
     'Explore our curated directory of IPTV topics: hardware video encoders, compatible player applications, playlist protocols, troubleshooting diagnostics, and subscription guides.',
   alternates: {
     canonical: 'https://thesmartersiptv.com/products/',
+    languages: buildHreflangAlternates('products/'),
     languages: {
       en: 'https://thesmartersiptv.com/products/',
       fr: 'https://thesmartersiptv.com/fr/products/',

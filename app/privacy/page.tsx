@@ -1,3 +1,4 @@
+import { buildHreflangAlternates } from '@/lib/seo';
 import React from 'react';
 import type { Metadata, Viewport } from 'next';
 import Header from '@/components/Header';
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
   description: 'Read the IPTV Smarters Pro privacy policy. We protect your personal data and maintain a strict zero-activity logging policy.',
   alternates: {
     canonical: 'https://thesmartersiptv.com/privacy/',
+    languages: buildHreflangAlternates('privacy/'),
   },
   openGraph: {
     title: 'Privacy Policy | IPTV Smarters Pro',

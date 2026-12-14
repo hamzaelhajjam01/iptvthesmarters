@@ -1,3 +1,4 @@
+import { buildHreflangAlternates } from '@/lib/seo';
 import React from 'react';
 import { Metadata } from 'next';
 import Header from '@/components/Header';
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   description: 'Buy top-rated IPTV Smarters Pro 4K subscription plans starting from $14.95. Stream 25,000+ live channels, 100,000+ VOD movies, 1-3 connections & instant activation.',
   alternates: {
     canonical: 'https://thesmartersiptv.com/pricing/',
+    languages: buildHreflangAlternates('pricing/'),
   },
 };
 

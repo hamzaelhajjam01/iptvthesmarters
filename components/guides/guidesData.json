@@ -1,5 +1,18 @@
 [
   {
+    "category": "troubleshooting",
+    "searchTitle": "iptv smarters pro external player (vlc & mx) & vpn setup (2026)",
+    "href": "/guides/iptv-smarters-pro-external-player-vlc-vpn-setup/",
+    "img": "/assets/images/guides/iptv-smarters-pro-external-player-vlc-vpn-setup.svg",
+    "alt": "IPTV Smarters Pro guide visual banner for External Player VLC MX and VPN Setup",
+    "badge": "External Player & VPN",
+    "tag": "Troubleshooting",
+    "readingTime": "7 min",
+    "updatedDate": "December 14, 2026",
+    "title": "IPTV Smarters Pro External Player (VLC & MX) & VPN Setup (2026)",
+    "desc": "How to connect VLC or MX Player as an external player in IPTV Smarters Pro and configure a VPN with WireGuard to stop buffering and ISP throttling."
+  },
+  {
     "category": "devices",
     "searchTitle": "iptv smarters pro on google tv, chromecast & apple tv 4k (2026 guide)",
     "href": "/guides/iptv-smarters-pro-google-tv-chromecast-apple-tv/",

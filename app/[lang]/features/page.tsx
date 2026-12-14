@@ -3,7 +3,8 @@ import { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { LOCALES } from '@/data/locales';
-import { getOriginalMain } from '@/lib/getPageContent';
+import { getOriginalMain, getOriginalJsonLd } from '@/lib/getPageContent';
+import { buildHreflangAlternates, getOriginalMeta, OG_LOCALE_MAP } from '@/lib/seo';
 
 interface PageProps {
   params: {
@@ -13,25 +14,55 @@ interface PageProps {
 
 export async function generateStaticParams() {
   return Object.keys(LOCALES)
-    .filter(lang => lang !== 'en')
-    .map(lang => ({ lang }));
+    .filter((lang) => lang !== 'en')
+    .map((lang) => ({ lang }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const currentLocale = LOCALES[params.lang] || LOCALES.en;
+  const originalMeta = getOriginalMeta(`${params.lang}/features/index.html`);
+  const title = originalMeta.title || `IPTV Smarters Pro Features (${currentLocale.name})`;
+  const description =
+    originalMeta.description ||
+    `IPTV Smarters Pro features information in ${currentLocale.name}.`;
+  const canonicalUrl = `https://thesmartersiptv.com/${params.lang}/features/`;
+
   return {
-    title: `IPTV Smarters Pro Features (${currentLocale.name}) — 4K & Anti-Freeze`,
-    description: 'Explore IPTV Smarters Pro features: Anti-Freeze technology, 4K HDR live streams, 7-day EPG guide, Catch-up TV, multi-screen player, and fast Xtream Codes login.',
+    title,
+    description,
     alternates: {
-      canonical: `https://thesmartersiptv.com/${params.lang}/features/`,
+      canonical: canonicalUrl,
+      languages: buildHreflangAlternates('features/'),
+    },
+    openGraph: {
+      type: 'website',
+      locale: OG_LOCALE_MAP[params.lang] || 'en_US',
+      url: canonicalUrl,
+      siteName: 'IPTV Smarters Pro',
+      title,
+      description,
+      images: ['/og-image.jpg'],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/og-image.jpg'],
     },
   };
 }
 
 export default function LocalizedFeaturesPage({ params }: PageProps) {
   const mainHtml = getOriginalMain(`${params.lang}/features/index.html`);
+  const originalJsonLd = getOriginalJsonLd(`${params.lang}/features/index.html`);
   return (
     <>
+      {originalJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(originalJsonLd) }}
+        />
+      )}
       <Header currentLang={params.lang} />
       <main className="flex-1" dangerouslySetInnerHTML={{ __html: mainHtml }} />
       <Footer currentLang={params.lang} />
