@@ -28,12 +28,14 @@ export const metadata: Metadata = {
     url: 'https://thesmartersiptv.com/web-player/',
     siteName: 'IPTV Smarters Pro',
     type: 'website',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Smarters IPTV Web Player — Official Chrome & Firefox Extension',
     description:
       'Watch IPTV online in your browser. Free HLS, M3U & Xtream Codes web player extension for Chrome, Firefox & Edge.',
+    images: ['/og-image.jpg'],
   },
 };
 

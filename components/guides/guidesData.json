@@ -1,5 +1,18 @@
 [
   {
+    "category": "setup",
+    "searchTitle": "how to record live tv, use catch-up & multi-screen on iptv smarters pro (2026)",
+    "href": "/guides/iptv-smarters-pro-record-live-tv-catch-up-multiscreen/",
+    "img": "/assets/images/guides/iptv-smarters-pro-record-live-tv-catch-up-multiscreen.svg",
+    "alt": "IPTV Smarters Pro guide visual banner for Recording Live TV, Catch-Up and Multi-Screen",
+    "badge": "DVR & Multi-Screen",
+    "tag": "Setup",
+    "readingTime": "6 min",
+    "updatedDate": "December 15, 2026",
+    "title": "How to Record Live TV, Use Catch-Up & Multi-Screen on IPTV Smarters Pro (2026)",
+    "desc": "Step-by-step guide to DVR live TV recording, Catch-Up TV replay, and 4-channel Multi-Screen quad view in IPTV Smarters Pro."
+  },
+  {
     "category": "troubleshooting",
     "searchTitle": "iptv smarters pro external player (vlc & mx) & vpn setup (2026)",
     "href": "/guides/iptv-smarters-pro-external-player-vlc-vpn-setup/",
