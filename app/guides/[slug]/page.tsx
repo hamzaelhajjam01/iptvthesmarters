@@ -3,7 +3,9 @@ import { Metadata } from 'next';
 import { getGuideBySlug, GUIDES } from '@/data/guides';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { getOriginalMain, getOriginalJsonLd } from '@/lib/getPageContent';
+import { getOriginalMain, getGuideDates } from '@/lib/getPageContent';
+import { buildGuideGraph } from '@/lib/eeat';
+import GuideByline from '@/components/guides/GuideByline';
 
 interface PageProps {
   params: {
@@ -52,57 +54,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default function EnglishGuidePage({ params }: PageProps) {
   const guide = getGuideBySlug(params.slug);
   const mainHtml = getOriginalMain(`guides/${params.slug}/index.html`);
-  const originalJsonLd = getOriginalJsonLd(`guides/${params.slug}/index.html`);
+  const dates = getGuideDates(`guides/${params.slug}/index.html`);
 
-  const fallbackJsonLd = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'Article',
-        '@id': `https://thesmartersiptv.com/guides/${params.slug}/#article`,
-        headline: guide ? guide.title : params.slug,
-        description: guide ? guide.desc : '',
-        url: `https://thesmartersiptv.com/guides/${params.slug}/`,
-        image: 'https://thesmartersiptv.com/og-image.jpg',
-        inLanguage: 'en',
-        publisher: {
-          '@type': 'Organization',
-          name: 'IPTV Smarters Pro',
-          url: 'https://thesmartersiptv.com/',
-          logo: {
-            '@type': 'ImageObject',
-            url: 'https://thesmartersiptv.com/assets/images/brand/logo.png',
-          },
-        },
-      },
-      {
-        '@type': 'BreadcrumbList',
-        '@id': `https://thesmartersiptv.com/guides/${params.slug}/#breadcrumb`,
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Home',
-            item: 'https://thesmartersiptv.com/',
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Guides',
-            item: 'https://thesmartersiptv.com/guides/',
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: guide ? guide.title : params.slug,
-            item: `https://thesmartersiptv.com/guides/${params.slug}/`,
-          },
-        ],
-      },
-    ],
-  };
-
-  const jsonLd = originalJsonLd || fallbackJsonLd;
+  const jsonLd = buildGuideGraph({
+    slug: params.slug,
+    lang: 'en',
+    title: guide ? guide.title : params.slug,
+    description: guide ? guide.desc : '',
+    datePublished: dates.datePublished,
+    dateModified: dates.dateModified,
+  });
 
   return (
     <>
@@ -112,6 +73,12 @@ export default function EnglishGuidePage({ params }: PageProps) {
       />
       <Header currentLang="en" guideSlug={params.slug} />
       <main className="flex-1" dangerouslySetInnerHTML={{ __html: mainHtml }} />
+      <GuideByline
+        lang="en"
+        datePublished={dates.datePublished}
+        dateModified={dates.dateModified}
+        readTime={guide?.readTime}
+      />
       <Footer currentLang="en" />
     </>
   );

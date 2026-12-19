@@ -207,6 +207,11 @@ export default function Footer({ currentLang = 'en' }: FooterProps) {
             <h2 className="font-bold text-white uppercase tracking-wider text-[11px] mb-4">Company</h2>
             <ul className="space-y-2.5 text-xs text-zinc-400">
               <li>
+                <Link href="/about/" className="hover:text-white transition-colors tappable">
+                  About Us
+                </Link>
+              </li>
+              <li>
                 <Link href={`${prefix}contact/`} className="hover:text-white transition-colors tappable">
                   Contact Us
                 </Link>

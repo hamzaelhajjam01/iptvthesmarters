@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
+import { buildSiteGraph } from '@/lib/eeat';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -38,6 +39,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(buildSiteGraph()) }}
+        />
         <script
           dangerouslySetInnerHTML={{
             __html:

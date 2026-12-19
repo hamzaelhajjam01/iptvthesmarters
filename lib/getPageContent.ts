@@ -26,6 +26,36 @@ export function getOriginalFooter(lang: string = 'en'): string {
   return footerMatch ? footerMatch[0] : '';
 }
 
+export interface GuideDates {
+  datePublished?: string;
+  dateModified?: string;
+}
+
+// Extract the real datePublished / dateModified baked into a guide's static HTML.
+// Uses the earliest datePublished and the latest dateModified found across all JSON-LD blocks.
+export function getGuideDates(relPath: string): GuideDates {
+  const filePath = path.join(process.cwd(), 'Iptv The smarters Pro', relPath);
+  if (!fs.existsSync(filePath)) {
+    return {};
+  }
+  const rawHtml = fs.readFileSync(filePath, 'utf8');
+  const published = Array.from(
+    rawHtml.matchAll(/"datePublished"\s*:\s*"([^"]+)"/g)
+  ).map((m) => m[1]);
+  const modified = Array.from(
+    rawHtml.matchAll(/"dateModified"\s*:\s*"([^"]+)"/g)
+  ).map((m) => m[1]);
+
+  const result: GuideDates = {};
+  if (published.length) {
+    result.datePublished = published.sort()[0]; // earliest
+  }
+  if (modified.length) {
+    result.dateModified = modified.sort()[modified.length - 1]; // latest
+  }
+  return result;
+}
+
 export function getOriginalJsonLd(relPath: string): object | null {
   const filePath = path.join(process.cwd(), 'Iptv The smarters Pro', relPath);
   if (!fs.existsSync(filePath)) {

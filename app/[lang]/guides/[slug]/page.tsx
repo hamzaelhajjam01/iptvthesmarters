@@ -4,7 +4,9 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { LOCALES } from '@/data/locales';
 import { getGuideBySlug, GUIDES } from '@/data/guides';
-import { getOriginalMain, getOriginalJsonLd } from '@/lib/getPageContent';
+import { getOriginalMain, getGuideDates } from '@/lib/getPageContent';
+import { buildGuideGraph } from '@/lib/eeat';
+import GuideByline from '@/components/guides/GuideByline';
 
 export const viewport: Viewport = {
   themeColor: '#0a0a0c',
@@ -69,57 +71,16 @@ export default function LocalizedGuidePage({ params }: PageProps) {
   const localizedDesc =
     guide?.translations?.[params.lang]?.desc || guide?.desc || '';
   const mainHtml = getOriginalMain(`${params.lang}/guides/${params.slug}/index.html`);
-  const originalJsonLd = getOriginalJsonLd(`${params.lang}/guides/${params.slug}/index.html`);
+  const dates = getGuideDates(`${params.lang}/guides/${params.slug}/index.html`);
 
-  const fallbackJsonLd = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'Article',
-        '@id': `https://thesmartersiptv.com/${params.lang}/guides/${params.slug}/#article`,
-        headline: localizedTitle,
-        description: localizedDesc,
-        url: `https://thesmartersiptv.com/${params.lang}/guides/${params.slug}/`,
-        image: 'https://thesmartersiptv.com/og-image.jpg',
-        inLanguage: params.lang,
-        publisher: {
-          '@type': 'Organization',
-          name: 'IPTV Smarters Pro',
-          url: 'https://thesmartersiptv.com/',
-          logo: {
-            '@type': 'ImageObject',
-            url: 'https://thesmartersiptv.com/assets/images/brand/logo.png',
-          },
-        },
-      },
-      {
-        '@type': 'BreadcrumbList',
-        '@id': `https://thesmartersiptv.com/${params.lang}/guides/${params.slug}/#breadcrumb`,
-        itemListElement: [
-          {
-            '@type': 'ListItem',
-            position: 1,
-            name: 'Home',
-            item: `https://thesmartersiptv.com/${params.lang}/`,
-          },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: 'Guides',
-            item: `https://thesmartersiptv.com/${params.lang}/guides/`,
-          },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: localizedTitle,
-            item: `https://thesmartersiptv.com/${params.lang}/guides/${params.slug}/`,
-          },
-        ],
-      },
-    ],
-  };
-
-  const jsonLd = originalJsonLd || fallbackJsonLd;
+  const jsonLd = buildGuideGraph({
+    slug: params.slug,
+    lang: params.lang,
+    title: localizedTitle,
+    description: localizedDesc,
+    datePublished: dates.datePublished,
+    dateModified: dates.dateModified,
+  });
 
   return (
     <>
@@ -129,6 +90,12 @@ export default function LocalizedGuidePage({ params }: PageProps) {
       />
       <Header currentLang={params.lang} guideSlug={params.slug} />
       <main className="flex-1" dir={params.lang === "ar" ? "rtl" : "ltr"} dangerouslySetInnerHTML={{ __html: mainHtml }} />
+      <GuideByline
+        lang={params.lang}
+        datePublished={dates.datePublished}
+        dateModified={dates.dateModified}
+        readTime={guide?.readTime}
+      />
       <Footer currentLang={params.lang} />
     </>
   );
