@@ -1,5 +1,18 @@
 [
   {
+    "category": "setup",
+    "searchTitle": "how to enable subtitles, switch audio tracks & fix sync in iptv smarters pro (2026)",
+    "href": "/guides/iptv-smarters-pro-subtitles-audio-tracks-setup/",
+    "img": "/assets/images/guides/iptv-smarters-pro-subtitles-audio-tracks-setup.svg",
+    "alt": "IPTV Smarters Pro guide visual banner for Subtitles and Audio Tracks Setup",
+    "badge": "Subtitles & Audio",
+    "tag": "Setup",
+    "readingTime": "6 min",
+    "updatedDate": "December 21, 2026",
+    "title": "How to Enable Subtitles, Switch Audio Tracks & Fix Sync in IPTV Smarters Pro (2026)",
+    "desc": "Step-by-step guide to turning on embedded subtitles, loading OpenSubtitles, changing audio tracks, and fixing subtitle delay in IPTV Smarters Pro."
+  },
+  {
     "category": "troubleshooting",
     "searchTitle": "iptv smarters pro playback error, invalid details & 403/502 fixes (2026)",
     "href": "/guides/iptv-smarters-pro-playback-error-invalid-details-fix/",

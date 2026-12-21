@@ -4,7 +4,7 @@ import { getGuideBySlug, GUIDES } from '@/data/guides';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { getOriginalMain, getOriginalJsonLd } from '@/lib/getPageContent';
-import { buildHreflangAlternates } from '@/lib/seo';
+import { buildHreflangAlternates, extractFaqEntities } from '@/lib/seo';
 
 interface PageProps {
   params: {
@@ -103,6 +103,15 @@ export default function EnglishGuidePage({ params }: PageProps) {
       },
     ],
   };
+
+  const faqEntities = extractFaqEntities(mainHtml);
+  if (faqEntities.length > 0 && Array.isArray((fallbackJsonLd as { '@graph'?: unknown[] })['@graph'])) {
+    (fallbackJsonLd['@graph'] as unknown[]).push({
+      '@type': 'FAQPage',
+      '@id': `https://thesmartersiptv.com/guides/${params.slug}/#faq`,
+      mainEntity: faqEntities,
+    });
+  }
 
   const jsonLd = originalJsonLd || fallbackJsonLd;
 

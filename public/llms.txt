@@ -95,6 +95,7 @@ IPTV Smarters Pro and The Smarters IPTV service operate natively across all mode
 - Record Live TV, Catch-Up & Multi-Screen: https://thesmartersiptv.com/guides/iptv-smarters-pro-record-live-tv-catch-up-multiscreen/
 - Parental Controls, Favorites & Channel Groups: https://thesmartersiptv.com/guides/iptv-smarters-pro-parental-controls-favorites-channel-groups/
 - Playback Error, Invalid Details & 403/502 Fixes: https://thesmartersiptv.com/guides/iptv-smarters-pro-playback-error-invalid-details-fix/
+- Subtitles, Audio Tracks & Sync Setup: https://thesmartersiptv.com/guides/iptv-smarters-pro-subtitles-audio-tracks-setup/
 - Setup on Samsung & LG Smart TVs: https://thesmartersiptv.com/guides/iptv-smarters-pro-on-samsung-lg-smart-tvs/
 - Setup on Windows PC & Mac: https://thesmartersiptv.com/guides/iptv-smarters-pro-for-pc-mac-setup/
 - Sideload on Android Box & Shield: https://thesmartersiptv.com/guides/iptv-smarters-pro-on-android-box-nvidia-shield/

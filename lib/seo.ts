@@ -51,3 +51,27 @@ export function getOriginalMeta(relPath: string): { title?: string; description?
     description: descMatch ? descMatch[1].trim() : undefined,
   };
 }
+
+/**
+ * Extract FAQ Question/Answer pairs from the #faq section of a guide's HTML
+ * for structured FAQPage JSON-LD (SEO & GEO).
+ */
+export function extractFaqEntities(
+  html: string
+): Array<{ '@type': 'Question'; name: string; acceptedAnswer: { '@type': 'Answer'; text: string } }> {
+  const faqIdx = html.indexOf('id="faq"');
+  if (faqIdx === -1) return [];
+  const faqSlice = html.slice(faqIdx);
+  const stripTags = (s: string) => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  const matches = [...faqSlice.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/gi)];
+  return matches
+    .map((m) => ({
+      '@type': 'Question' as const,
+      name: stripTags(m[1]),
+      acceptedAnswer: {
+        '@type': 'Answer' as const,
+        text: stripTags(m[2]),
+      },
+    }))
+    .filter((q) => q.name.length > 0 && q.acceptedAnswer.text.length > 0);
+}

@@ -5,7 +5,7 @@ import Footer from '@/components/Footer';
 import { LOCALES } from '@/data/locales';
 import { getGuideBySlug, GUIDES } from '@/data/guides';
 import { getOriginalMain } from '@/lib/getPageContent';
-import { buildHreflangAlternates, OG_LOCALE_MAP } from '@/lib/seo';
+import { buildHreflangAlternates, extractFaqEntities, OG_LOCALE_MAP } from '@/lib/seo';
 
 export const viewport: Viewport = {
   themeColor: '#0a0a0c',
@@ -120,6 +120,15 @@ export default function LocalizedGuidePage({ params }: PageProps) {
       },
     ],
   };
+
+  const faqEntities = extractFaqEntities(mainHtml);
+  if (faqEntities.length > 0) {
+    (localizedJsonLd['@graph'] as unknown[]).push({
+      '@type': 'FAQPage',
+      '@id': `https://thesmartersiptv.com/${params.lang}/guides/${params.slug}/#faq`,
+      mainEntity: faqEntities,
+    });
+  }
 
   const jsonLd = localizedJsonLd;
 
