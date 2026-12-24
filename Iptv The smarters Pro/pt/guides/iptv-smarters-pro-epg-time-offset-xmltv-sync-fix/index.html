@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt" dir="ltr"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corrigir Hora Errada no EPG, Fuso Horário e XMLTV no IPTV Smarters Pro (2026) | IPTV Smarters Pro</title>
+    <meta name="description" content="Como corrigir o guia TV EPG adiantado ou atrasado em +/- 1 hora, ajustar o Time Shift e ativar atualizações automáticas XMLTV no IPTV Smarters Pro.">
+    <link rel="canonical" href="https://thesmartersiptv.com/pt/guides/iptv-smarters-pro-epg-time-offset-xmltv-sync-fix/">
+  </head>
+  <body class="bg-black text-white">
+    <main class="flex-1">
+        <div class="bg-zinc-950 min-h-screen">
+          <div class="relative pt-32 pb-16 md:pt-40 md:pb-24 border-b border-zinc-900 overflow-hidden">
+            <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-blue-500/5 rounded-full blur-[120px] pointer-events-none -z-10 translate-x-1/2 -translate-y-1/2"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+              <a href="/pt/guides/" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-zinc-500 hover:text-zinc-300 transition-colors mb-8 group"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>Voltar à Base de Conhecimento</a>
+              <div class="flex items-center gap-4 mb-6 flex-wrap">
+                <span class="inline-flex px-3 py-1 bg-blue-500/10 text-blue-400 border-blue-500/20 text-[10px] font-bold uppercase tracking-widest rounded-full">Resolução de problemas</span>
+                <div class="flex items-center gap-2 text-xs font-medium text-zinc-400"><span>6 min de leitura</span></div>
+                <div class="flex items-center gap-2 text-xs font-medium text-zinc-400"><span>Atualizado a 24 de dezembro de 2026</span></div>
+              </div>
+              <h1 class="reveal-on-scroll text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-8 tracking-tight max-w-4xl is-visible">Corrigir Hora Errada no EPG, Fuso Horário e XMLTV no IPTV Smarters Pro (2026)</h1>
+              <p class="text-lg md:text-xl text-zinc-400 leading-relaxed max-w-3xl mb-8">Corrija diferenças de hora de verão, fusos horários errados e guias desatualizados em dois minutos.</p>
+              <div class="flex items-center gap-3 text-sm text-zinc-300 font-medium mb-12">
+                <div class="flex flex-col"><span>Revisto pela equipa editorial IPTV Smarters Pro</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+              <div class="lg:col-span-8">
+                <details class="lg:hidden bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-4 mb-10">
+                  <summary class="text-white font-bold text-sm uppercase tracking-wider flex items-center justify-between cursor-pointer list-none">
+                    <span>Índice</span>
+                    <span class="text-zinc-500 text-xs">Toque para expandir</span>
+                  </summary>
+                  <ul class="space-y-3 text-sm mt-4 pt-4 border-t border-zinc-800/50">
+                    <li><a href="#section-1" class="text-zinc-400 hover:text-blue-400 transition-colors">Tabela de Diagnóstico de Horário EPG</a></li>
+                    <li><a href="#section-2" class="text-zinc-400 hover:text-blue-400 transition-colors">Passo 1: Ajustar o EPG Time Shift</a></li>
+                    <li><a href="#section-3" class="text-zinc-400 hover:text-blue-400 transition-colors">Passo 2: Relógio do Dispositivo e Auto-Atualização</a></li>
+                    <li><a href="#section-4" class="text-zinc-400 hover:text-blue-400 transition-colors">Xtream Codes API vs URL XMLTV Externo</a></li>
+                    <li><a href="#faq" class="text-zinc-400 hover:text-blue-400 transition-colors">Perguntas Frequentes</a></li>
+                  </ul>
+                </details>
+                <div class="prose">
+                  <p>Quando o guia EPG do <strong>IPTV Smarters Pro</strong> mostra horários errados, a causa está no fuso horário do dispositivo ou na opção <strong>EPG Time Shift</strong>.</p>
+                  <div class="heroui-callout not-prose" role="region" aria-label="IPTV Smarters Pro Recommendation">
+                    <div class="heroui-callout-inner">
+                      <div class="heroui-callout-header">
+                        <div class="heroui-callout-header-text">
+                          <span class="heroui-callout-chip"><span class="heroui-callout-chip-pulse" aria-hidden="true"></span>EPG 7 Dias Automático</span>
+                          <h3 class="heroui-callout-title">Guia TV de 7 Dias Sempre Certo</h3>
+                        </div>
+                      </div>
+                      <p class="heroui-callout-desc">Evite links XMLTV quebrados com a nossa <a href="/pt/pricing/">subscrição IPTV Smarters Pro 4K</a> com EPG de 7 dias via Xtream Codes.</p>
+                      <div class="heroui-callout-actions">
+                        <a href="/pt/pricing/" class="heroui-callout-btn"><span>Ver Planos 4K</span></a>
+                        <span class="heroui-callout-meta">Entrega Xtream Codes Imediata · 99,9% Uptime</span>
+                      </div>
+                    </div>
+                  </div>
+                  <h2 id="section-1" class="scroll-mt-32">Tabela de Diagnóstico de Horário EPG</h2>
+                  <table>
+                    <thead><tr><th>Sintoma EPG</th><th>Causa</th><th>Solução</th></tr></thead>
+                    <tbody><tr><td><strong>Diferença de 1 hora</strong></td><td>Mudança para hora de verão/inverno</td><td>Definir EPG Time Shift para +1 ou -1h</td></tr><tr><td><strong>Diferença de 2–8 horas</strong></td><td>Fuso horário do dispositivo errado</td><td>Ativar hora automática na TV</td></tr><tr><td><strong>Sem informação</strong></td><td>Cache antiga ou M3U sem XMLTV</td><td>Atualizar EPG ou usar Xtream Codes</td></tr></tbody>
+                  </table>
+                  <h2 id="section-2" class="scroll-mt-32">Passo 1: Ajustar o EPG Time Shift</h2>
+                  <ol><li><strong>Abra as Definições:</strong> Toque no ícone de <strong>Definições</strong>.</li><li><strong>Selecione EPG:</strong> Vá a <strong>EPG</strong> &rarr; <strong>EPG Time Shift</strong>.</li><li><strong>Defina +/- horas:</strong> Escolha <code>+1</code> ou <code>-1</code> e guarde.</li></ol>
+                  <h2 id="section-3" class="scroll-mt-32">Passo 2: Relógio do Dispositivo e Auto-Atualização</h2>
+                  <ol><li><strong>Verifique o fuso horário:</strong> Ative <strong>Data e hora automáticas</strong> na TV ou Firestick.</li><li><strong>Ative Auto-Update EPG:</strong> Em <em>Definições &gt; Automatização</em>, ative a atualização a cada 24h.</li><li><strong>Atualização manual:</strong> Toque em <strong>Atualizar EPG</strong> no ecrã inicial.</li></ol>
+                  <h2 id="section-4" class="scroll-mt-32">Xtream Codes API vs URL XMLTV Externo</h2>
+                  <blockquote><strong>Dica:</strong> Ao entrar com <strong>Xtream Codes API</strong>, o EPG de 7 dias sincroniza automaticamente sem precisar de URL XMLTV.</blockquote>
+                </div>
+                <div id="faq" class="mt-16 pt-12 border-t border-zinc-900/50 scroll-mt-32">
+                  <h2 class="text-3xl font-bold text-white mb-8 tracking-tight">Perguntas Frequentes</h2>
+                  <div class="space-y-6">
+                  <div class="reveal-on-scroll bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-3" id="faq-1">Porque está o EPG 1 hora atrasado?</h3>
+                    <p class="text-zinc-400 leading-relaxed">Alguns feeds XMLTV mantêm UTC fixo; ajuste o Time Shift para +1 ou -1.</p>
+                  </div>
+                  <div class="reveal-on-scroll bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-3" id="faq-2">Com que frequência devo atualizar o EPG?</h3>
+                    <p class="text-zinc-400 leading-relaxed">A cada 24 horas automaticamente é suficiente.</p>
+                  </div>
+                  <div class="reveal-on-scroll bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-3" id="faq-3">Porque a minha lista M3U não tem EPG?</h3>
+                    <p class="text-zinc-400 leading-relaxed">Links M3U exigem um URL XMLTV separado; use Xtream Codes API.</p>
+                  </div></div>
+                </div>
+              </div>
+              <aside class="hidden lg:block lg:col-span-4">
+                <div class="sticky top-28 space-y-6">
+                  <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-6">
+                    <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Índice</h3>
+                    <ul class="space-y-3 text-sm">
+                      <li><a href="#section-1" class="text-zinc-400 hover:text-blue-400 transition-colors">Tabela de Diagnóstico de Horário EPG</a></li>
+                      <li><a href="#section-2" class="text-zinc-400 hover:text-blue-400 transition-colors">Passo 1: Ajustar o EPG Time Shift</a></li>
+                      <li><a href="#section-3" class="text-zinc-400 hover:text-blue-400 transition-colors">Passo 2: Relógio do Dispositivo e Auto-Atualização</a></li>
+                      <li><a href="#section-4" class="text-zinc-400 hover:text-blue-400 transition-colors">Xtream Codes API vs URL XMLTV Externo</a></li>
+                      <li><a href="#faq" class="text-zinc-400 hover:text-blue-400 transition-colors">Perguntas Frequentes</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </main>
+  </body></html>

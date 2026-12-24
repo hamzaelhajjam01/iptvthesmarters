@@ -1,5 +1,18 @@
 [
   {
+    "category": "troubleshooting",
+    "searchTitle": "fix wrong epg time, timezone offset & xmltv sync in iptv smarters pro (2026)",
+    "href": "/guides/iptv-smarters-pro-epg-time-offset-xmltv-sync-fix/",
+    "img": "/assets/images/guides/iptv-smarters-pro-epg-time-offset-xmltv-sync-fix.svg",
+    "alt": "IPTV Smarters Pro guide visual banner for EPG Time Offset and XMLTV Sync Fix",
+    "badge": "EPG Time & XMLTV",
+    "tag": "Troubleshooting",
+    "readingTime": "6 min",
+    "updatedDate": "December 24, 2026",
+    "title": "Fix Wrong EPG Time, Timezone Offset & XMLTV Sync in IPTV Smarters Pro (2026)",
+    "desc": "How to fix EPG TV Guide showing the wrong time (+/- 1 hour), adjust Time Shift offset, and enable automatic XMLTV EPG updates in IPTV Smarters Pro."
+  },
+  {
     "category": "setup",
     "searchTitle": "how to enable subtitles, switch audio tracks & fix sync in iptv smarters pro (2026)",
     "href": "/guides/iptv-smarters-pro-subtitles-audio-tracks-setup/",

@@ -84,6 +84,8 @@ export default function LocalizedGuidePage({ params }: PageProps) {
         url: `https://thesmartersiptv.com/${params.lang}/guides/${params.slug}/`,
         image: 'https://thesmartersiptv.com/og-image.jpg',
         inLanguage: params.lang,
+        datePublished: '2026-10-31T08:00:00+00:00',
+        dateModified: '2026-12-24T08:00:00+00:00',
         publisher: {
           '@type': 'Organization',
           name: 'IPTV Smarters Pro',

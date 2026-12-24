@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fix Wrong EPG Time, Timezone Offset & XMLTV Sync in IPTV Smarters Pro (2026) | IPTV Smarters Pro</title>
+    <meta name="description" content="How to fix EPG TV Guide showing the wrong time (+/- 1 hour), adjust Time Shift offset, and enable automatic XMLTV EPG updates in IPTV Smarters Pro.">
+    <link rel="canonical" href="https://thesmartersiptv.com/guides/iptv-smarters-pro-epg-time-offset-xmltv-sync-fix/">
+  </head>
+  <body class="bg-black text-white">
+    <main class="flex-1">
+        <div class="bg-zinc-950 min-h-screen">
+          <div class="relative pt-32 pb-16 md:pt-40 md:pb-24 border-b border-zinc-900 overflow-hidden">
+            <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-blue-500/5 rounded-full blur-[120px] pointer-events-none -z-10 translate-x-1/2 -translate-y-1/2"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+              <a href="/guides/" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-zinc-500 hover:text-zinc-300 transition-colors mb-8 group"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-left"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>Back to Knowledge Base</a>
+              <div class="flex items-center gap-4 mb-6 flex-wrap">
+                <span class="inline-flex px-3 py-1 bg-blue-500/10 text-blue-400 border-blue-500/20 text-[10px] font-bold uppercase tracking-widest rounded-full">Troubleshooting</span>
+                <div class="flex items-center gap-2 text-xs font-medium text-zinc-400"><span>6 min read</span></div>
+                <div class="flex items-center gap-2 text-xs font-medium text-zinc-400"><span>Updated December 24, 2026</span></div>
+              </div>
+              <h1 class="reveal-on-scroll text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.15] mb-8 tracking-tight max-w-4xl is-visible">Fix Wrong EPG Time, Timezone Offset & XMLTV Sync in IPTV Smarters Pro (2026)</h1>
+              <p class="text-lg md:text-xl text-zinc-400 leading-relaxed max-w-3xl mb-8">Correct 1-hour Daylight Saving offsets, mismatched timezones, and stale XMLTV schedules in under two minutes.</p>
+              <div class="flex items-center gap-3 text-sm text-zinc-300 font-medium mb-12">
+                <div class="flex flex-col"><span>Reviewed by the IPTV Smarters Pro Editorial Team</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+              <div class="lg:col-span-8">
+                <details class="lg:hidden bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-4 mb-10">
+                  <summary class="text-white font-bold text-sm uppercase tracking-wider flex items-center justify-between cursor-pointer list-none">
+                    <span>Contents</span>
+                    <span class="text-zinc-500 text-xs">Tap to expand</span>
+                  </summary>
+                  <ul class="space-y-3 text-sm mt-4 pt-4 border-t border-zinc-800/50">
+                    <li><a href="#section-1" class="text-zinc-400 hover:text-blue-400 transition-colors">EPG Time Offset Troubleshooting Matrix</a></li>
+                    <li><a href="#section-2" class="text-zinc-400 hover:text-blue-400 transition-colors">Step 1: Adjust EPG Time Shift in IPTV Smarters Pro</a></li>
+                    <li><a href="#section-3" class="text-zinc-400 hover:text-blue-400 transition-colors">Step 2: Fix Device Clock & Auto-Update XMLTV EPG</a></li>
+                    <li><a href="#section-4" class="text-zinc-400 hover:text-blue-400 transition-colors">Xtream Codes API vs. External XMLTV URLs</a></li>
+                    <li><a href="#faq" class="text-zinc-400 hover:text-blue-400 transition-colors">Frequently Asked Questions</a></li>
+                  </ul>
+                </details>
+                <div class="prose">
+                  <p>When your <strong>IPTV Smarters Pro</strong> Electronic Program Guide (EPG) is off by 1 hour or several hours—even though the right channels load—the cause is almost always your device timezone, Daylight Saving Time (DST), or the app’s <strong>EPG Time Shift</strong> setting.</p>
+                  <div class="heroui-callout not-prose" role="region" aria-label="IPTV Smarters Pro Recommendation">
+                    <div class="heroui-callout-inner">
+                      <div class="heroui-callout-header">
+                        <div class="heroui-callout-header-text">
+                          <span class="heroui-callout-chip"><span class="heroui-callout-chip-pulse" aria-hidden="true"></span>7-Day Auto-Synced EPG</span>
+                          <h3 class="heroui-callout-title">Get an Accurate 7-Day TV Guide Out of the Box</h3>
+                        </div>
+                      </div>
+                      <p class="heroui-callout-desc">Avoid broken XMLTV links and missing channel schedules. Pair your app with our <a href="/pricing/">top-rated IPTV Smarters Pro 4K subscription</a> featuring automatic 7-day Xtream Codes EPG.</p>
+                      <div class="heroui-callout-actions">
+                        <a href="/pricing/" class="heroui-callout-btn"><span>View 4K Subscription Plans</span></a>
+                        <span class="heroui-callout-meta">Instant Xtream Codes Delivery · 99.9% Uptime</span>
+                      </div>
+                    </div>
+                  </div>
+                  <h2 id="section-1" class="scroll-mt-32">EPG Time Offset Troubleshooting Matrix</h2>
+                  <table>
+                    <thead><tr><th>EPG Symptom</th><th>Root Cause</th><th>Recommended Fix</th></tr></thead>
+                    <tbody><tr><td><strong>Off by exactly 1 hour</strong></td><td>Daylight Saving Time (DST) mismatch</td><td>Set EPG Time Shift to +1 or -1 hour</td></tr><tr><td><strong>Off by 2–8 hours</strong></td><td>Device timezone or UTC/GMT mismatch</td><td>Sync Firestick/TV clock to local timezone</td></tr><tr><td><strong>Shows "No Information"</strong></td><td>Stale cache or M3U without XMLTV</td><td>Click Refresh EPG or use Xtream Codes API</td></tr></tbody>
+                  </table>
+                  <h2 id="section-2" class="scroll-mt-32">Step 1: Adjust EPG Time Shift in IPTV Smarters Pro</h2>
+                  <ol><li><strong>Open Settings:</strong> From the home dashboard, click the <strong>Settings</strong> gear icon.</li><li><strong>Select EPG Settings:</strong> Open <strong>EPG</strong> (or <strong>EPG Time Shift</strong>) to adjust the guide offset.</li><li><strong>Set +/- Hours:</strong> Shift the offset by <code>+1</code>, <code>-1</code>, or your exact UTC difference, then tap <strong>Save</strong>.</li></ol>
+                  <h2 id="section-3" class="scroll-mt-32">Step 2: Fix Device Clock & Auto-Update XMLTV EPG</h2>
+                  <ol><li><strong>Check Device Timezone:</strong> On Firestick, Android TV, or Apple TV, ensure <strong>Automatic Date &amp; Time</strong> and your local city timezone are enabled.</li><li><strong>Enable Auto-Update EPG:</strong> In <em>Settings &gt; Automation</em>, turn on <strong>Auto-Update EPG</strong> every 1–2 days so schedules stay current.</li><li><strong>Manual Refresh:</strong> Return to the dashboard and tap <strong>Refresh EPG</strong> (takes 10–20 seconds over Xtream Codes API).</li></ol>
+                  <h2 id="section-4" class="scroll-mt-32">Xtream Codes API vs. External XMLTV URLs</h2>
+                  <blockquote><strong>Pro Tip:</strong> If you logged in via raw M3U, EPG requires a separate XMLTV URL. Logging in via <strong>Xtream Codes API</strong> automatically pulls your provider’s synced 7-day EPG without manual XMLTV links.</blockquote>
+                </div>
+                <div id="faq" class="mt-16 pt-12 border-t border-zinc-900/50 scroll-mt-32">
+                  <h2 class="text-3xl font-bold text-white mb-8 tracking-tight">Frequently Asked Questions</h2>
+                  <div class="space-y-6">
+                  <div class="reveal-on-scroll bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-3" id="faq-1">Why is my EPG 1 hour behind after Daylight Saving Time?</h3>
+                    <p class="text-zinc-400 leading-relaxed">Some XMLTV feeds stay on standard UTC/winter time; setting EPG Time Shift to +1 (or -1) in IPTV Smarters Pro fixes it immediately.</p>
+                  </div>
+                  <div class="reveal-on-scroll bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-3" id="faq-2">Can I set different EPG offsets for UK vs US channels?</h3>
+                    <p class="text-zinc-400 leading-relaxed">IPTV Smarters Pro applies one global Time Shift per profile; for mixed regions, ensure your device clock is accurate so UTC timestamps convert properly.</p>
+                  </div>
+                  <div class="reveal-on-scroll bg-zinc-900/30 border border-zinc-800/60 rounded-2xl p-6">
+                    <h3 class="text-xl font-bold text-white mb-3" id="faq-3">How often should I refresh the EPG?</h3>
+                    <p class="text-zinc-400 leading-relaxed">Setting Auto-Update EPG to once every 24 hours keeps live sports and prime-time schedules accurate without slowing app startup.</p>
+                  </div></div>
+                </div>
+              </div>
+              <aside class="hidden lg:block lg:col-span-4">
+                <div class="sticky top-28 space-y-6">
+                  <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-6">
+                    <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contents</h3>
+                    <ul class="space-y-3 text-sm">
+                      <li><a href="#section-1" class="text-zinc-400 hover:text-blue-400 transition-colors">EPG Time Offset Troubleshooting Matrix</a></li>
+                      <li><a href="#section-2" class="text-zinc-400 hover:text-blue-400 transition-colors">Step 1: Adjust EPG Time Shift in IPTV Smarters Pro</a></li>
+                      <li><a href="#section-3" class="text-zinc-400 hover:text-blue-400 transition-colors">Step 2: Fix Device Clock & Auto-Update XMLTV EPG</a></li>
+                      <li><a href="#section-4" class="text-zinc-400 hover:text-blue-400 transition-colors">Xtream Codes API vs. External XMLTV URLs</a></li>
+                      <li><a href="#faq" class="text-zinc-400 hover:text-blue-400 transition-colors">Frequently Asked Questions</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </main>
+  </body></html>

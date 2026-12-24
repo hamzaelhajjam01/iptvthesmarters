@@ -96,6 +96,7 @@ IPTV Smarters Pro and The Smarters IPTV service operate natively across all mode
 - Parental Controls, Favorites & Channel Groups: https://thesmartersiptv.com/guides/iptv-smarters-pro-parental-controls-favorites-channel-groups/
 - Playback Error, Invalid Details & 403/502 Fixes: https://thesmartersiptv.com/guides/iptv-smarters-pro-playback-error-invalid-details-fix/
 - Subtitles, Audio Tracks & Sync Setup: https://thesmartersiptv.com/guides/iptv-smarters-pro-subtitles-audio-tracks-setup/
+- EPG Time Offset & XMLTV Sync Fix: https://thesmartersiptv.com/guides/iptv-smarters-pro-epg-time-offset-xmltv-sync-fix/
 - Setup on Samsung & LG Smart TVs: https://thesmartersiptv.com/guides/iptv-smarters-pro-on-samsung-lg-smart-tvs/
 - Setup on Windows PC & Mac: https://thesmartersiptv.com/guides/iptv-smarters-pro-for-pc-mac-setup/
 - Sideload on Android Box & Shield: https://thesmartersiptv.com/guides/iptv-smarters-pro-on-android-box-nvidia-shield/

@@ -67,6 +67,8 @@ export default function EnglishGuidePage({ params }: PageProps) {
         url: `https://thesmartersiptv.com/guides/${params.slug}/`,
         image: 'https://thesmartersiptv.com/og-image.jpg',
         inLanguage: 'en',
+        datePublished: '2026-12-13T08:00:00+00:00',
+        dateModified: '2026-12-24T08:00:00+00:00',
         publisher: {
           '@type': 'Organization',
           name: 'IPTV Smarters Pro',
