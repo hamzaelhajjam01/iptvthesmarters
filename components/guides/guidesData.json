@@ -1,5 +1,18 @@
 [
   {
+    "category": "comparisons",
+    "searchTitle": "xtream codes api vs. m3u playlist url in iptv smarters pro (2026)",
+    "href": "/guides/iptv-smarters-pro-xtream-codes-vs-m3u-url/",
+    "img": "/assets/images/guides/iptv-smarters-pro-xtream-codes-vs-m3u-url.svg",
+    "alt": "IPTV Smarters Pro guide visual banner for Xtream Codes vs M3U Comparison",
+    "badge": "Xtream vs M3U",
+    "tag": "Comparisons",
+    "readingTime": "6 min",
+    "updatedDate": "December 28, 2026",
+    "title": "Xtream Codes API vs. M3U Playlist URL in IPTV Smarters Pro (2026)",
+    "desc": "Compare Xtream Codes API vs. M3U URLs in IPTV Smarters Pro: EPG speed, Catch-Up TV, VOD organization, security, and which login method to choose."
+  },
+  {
     "category": "devices",
     "searchTitle": "iptv smarters pro on roku, playstation & xbox: 2026 setup & alternatives",
     "href": "/guides/iptv-smarters-pro-on-roku-playstation-xbox/",
@@ -112,9 +125,9 @@
     "badge": "IPTV Basics",
     "tag": "IPTV Services",
     "readingTime": "6 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "What Is IPTV? A Beginner's Guide",
+    "desc": "A plain-language explainer of how IPTV works, how it differs from traditional broadcast TV, and the terms you'll see everywhere."
   },
   {
     "category": "iptv services",
@@ -125,9 +138,9 @@
     "badge": "IPTV vs Cable",
     "tag": "IPTV Services",
     "readingTime": "5 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV vs. Cable TV: What's the Difference?",
+    "desc": "A practical comparison of how IPTV and traditional cable TV differ on cost, flexibility, hardware, and channel delivery."
   },
   {
     "category": "iptv services",
@@ -138,9 +151,9 @@
     "badge": "Choosing a Provider",
     "tag": "IPTV Services",
     "readingTime": "6 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How to Choose an IPTV Service: 7 Factors",
+    "desc": "Seven practical factors to evaluate before subscribing to any IPTV provider, from connection limits to legitimacy checks."
   },
   {
     "category": "iptv services",
@@ -151,9 +164,9 @@
     "badge": "IPTV Glossary",
     "tag": "IPTV Services",
     "readingTime": "5 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Glossary: M3U, EPG, VOD &amp; More Explained",
+    "desc": "Plain-language definitions for the IPTV terms you'll run into constantly: M3U, EPG, VOD, Xtream Codes, catch-up, and more."
   },
   {
     "category": "iptv services",
@@ -164,9 +177,9 @@
     "badge": "Pricing Explained",
     "tag": "IPTV Services",
     "readingTime": "5 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Pricing: Monthly vs. Annual vs. Lifetime",
+    "desc": "How monthly, annual, and \"lifetime\" IPTV billing structures actually differ, and the real trade-offs behind each one."
   },
   {
     "category": "devices",
@@ -177,9 +190,9 @@
     "badge": "Android Box Setup",
     "tag": "Devices",
     "readingTime": "6 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro on Android Box &amp; Nvidia Shield Setup",
+    "desc": "Install IPTV Smarters Pro on Nvidia Shield or any Android TV box via Google Play or sideloading, plus fixes for lag on generic boxes."
   },
   {
     "category": "devices",
@@ -190,9 +203,9 @@
     "badge": "iOS Setup",
     "tag": "Devices",
     "readingTime": "5 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro for iPhone & iPad: iOS Setup (2026)",
+    "desc": "Set up IPTV Smarters Pro on iPhone and iPad from the App Store and add your login in minutes, plus quick fixes for the most common iOS playback problems."
   },
   {
     "category": "setup",
@@ -203,9 +216,9 @@
     "badge": "Device Limits",
     "tag": "Setup",
     "readingTime": "4 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How Many Devices Can You Use IPTV Smarters Pro On?",
+    "desc": "Understand connection limits, simultaneous streams, and multi-device rules before you buy or share an IPTV Smarters Pro subscription."
   },
   {
     "category": "troubleshooting",
@@ -216,9 +229,9 @@
     "badge": "Black Screen Fix",
     "tag": "Troubleshooting",
     "readingTime": "5 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro Black Screen: How to Fix It",
+    "desc": "Stream loads but the screen stays black? Fix hardware decoder conflicts, HDMI-CEC issues, and resolution mismatches step by step."
   },
   {
     "category": "troubleshooting",
@@ -229,9 +242,9 @@
     "badge": "No Sound Fix",
     "tag": "Troubleshooting",
     "readingTime": "4 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro No Sound: How to Fix Audio Issues",
+    "desc": "Picture works but there's no audio? Fix passthrough conflicts and codec mismatches causing silent playback in IPTV Smarters Pro."
   },
   {
     "category": "troubleshooting",
@@ -242,9 +255,9 @@
     "badge": "Update Failed Fix",
     "tag": "Troubleshooting",
     "readingTime": "4 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro Won't Update: How to Fix It",
+    "desc": "Stuck on an old version or getting an update failed error? Fix blocked installs, storage errors, and stale APK caches."
   },
   {
     "category": "setup",
@@ -255,9 +268,9 @@
     "badge": "Clear Cache Guide",
     "tag": "Setup",
     "readingTime": "3 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How to Clear Cache on IPTV Smarters Pro",
+    "desc": "Free up storage and fix sluggish performance by safely clearing the cache in IPTV Smarters Pro without losing your playlist login."
   },
   {
     "category": "setup",
@@ -268,9 +281,9 @@
     "badge": "Complete Master Manual",
     "tag": "Setup",
     "readingTime": "8 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro: The Complete Setup &amp; Streaming Guide",
+    "desc": "The definitive master manual for IPTV Smarters Pro. Complete device installation, Xtream Codes setup, EPG configuration, buffering fixes, and subscription plans."
   },
   {
     "category": "comparisons",
@@ -281,9 +294,9 @@
     "badge": "App Cost vs Subscription",
     "tag": "Comparisons",
     "readingTime": "6 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "Is IPTV Smarters Pro Free? App Cost vs Subscription (2026)",
+    "desc": "Is IPTV Smarters Pro free? We explain exactly what the free app includes and why you still need a paid Xtream Codes subscription for live channels — no surprises."
   },
   {
     "category": "troubleshooting",
@@ -294,9 +307,9 @@
     "badge": "Fix Buffering &amp; Lag",
     "tag": "Troubleshooting",
     "readingTime": "8 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro Buffering? 7 Fixes That Actually Work (2026)",
+    "desc": "Stop IPTV Smarters Pro buffering and freezing. 7 proven fixes for buffer size, video decoder, VPN and ISP throttling that get your streams running smoothly again."
   },
   {
     "category": "comparisons",
@@ -307,9 +320,9 @@
     "badge": "Smarters Pro vs TiviMate",
     "tag": "Comparisons",
     "readingTime": "7 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro vs TiviMate: Which Should You Use?",
+    "desc": "A deep-dive comparison of the two biggest IPTV players. Find out which app offers better UI, EPG management, and premium features."
   },
   {
     "category": "comparisons",
@@ -320,9 +333,9 @@
     "badge": "Smarters Pro vs IBO Player",
     "tag": "Comparisons",
     "readingTime": "6 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro vs IBO Player: Full Comparison",
+    "desc": "Comparing Smarters Pro against IBO Player. See which app wins on speed, MAC-based activation, and smart TV compatibility."
   },
   {
     "category": "comparisons",
@@ -333,9 +346,9 @@
     "badge": "Smarters vs Pro vs Lite",
     "tag": "Comparisons",
     "readingTime": "7 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters vs IPTV Smarters Pro vs Smarters Lite: What's the Difference?",
+    "desc": "Confused by the different versions? We break down the exact differences between the standard, Lite, and Pro versions of IPTV Smarters."
   },
   {
     "category": "setup",
@@ -346,9 +359,9 @@
     "badge": "Xtream Codes API Setup",
     "tag": "Setup",
     "readingTime": "5 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How to Set Up Xtream Codes in IPTV Smarters Pro",
+    "desc": "The fastest way to log in. Follow our step-by-step tutorial to enter your Xtream Codes API details without syntax errors."
   },
   {
     "category": "setup",
@@ -359,9 +372,9 @@
     "badge": "M3U Playlist Import",
     "tag": "Setup",
     "readingTime": "6 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How to Add an M3U Playlist to IPTV Smarters Pro (2026)",
+    "desc": "Add any M3U or M3U8 URL to IPTV Smarters Pro in a few steps. Our 2026 walkthrough covers importing large playlists and fixing loading errors on Firestick and Android TV."
   },
   {
     "category": "safety",
@@ -372,9 +385,9 @@
     "badge": "Safe &amp; Legal Guide",
     "tag": "Safety",
     "readingTime": "5 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "Is IPTV Smarters Pro Safe and Legal to Use?",
+    "desc": "Everything you need to know about the legality of IPTV Smarters Pro, copyright laws, and why a VPN is essential for streaming."
   },
   {
     "category": "setup",
@@ -385,9 +398,9 @@
     "badge": "How to Activate App",
     "tag": "Setup",
     "readingTime": "4 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How to Activate IPTV Smarters Pro (Step-by-Step)",
+    "desc": "A complete walkthrough to download, install, and activate the premium features of IPTV Smarters Pro on any supported device."
   },
   {
     "category": "troubleshooting",
@@ -398,9 +411,9 @@
     "badge": "Login Error Solutions",
     "tag": "Troubleshooting",
     "readingTime": "7 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro Login Not Working: How to Fix It",
+    "desc": "Fix invalid details, network errors, and login loops. Step-by-step solutions to get you back into your IPTV subscription."
   },
   {
     "category": "devices",
@@ -411,9 +424,9 @@
     "badge": "Firestick Setup Guide",
     "tag": "Devices",
     "readingTime": "6 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How to Install IPTV Smarters Pro on Firestick (2026 Guide)",
+    "desc": "The definitive Downloader guide for 2026. Get IPTV Smarters Pro onto your Amazon Fire TV Stick safely in under 5 minutes."
   },
   {
     "category": "devices",
@@ -424,9 +437,9 @@
     "badge": "Samsung &amp; LG Smart TV",
     "tag": "Devices",
     "readingTime": "8 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro on Samsung &amp; LG Smart TVs: Full Setup",
+    "desc": "Skip the Firestick. Learn how to install the official Smarters Pro app directly from your Samsung Tizen or LG WebOS store."
   },
   {
     "category": "troubleshooting",
@@ -437,9 +450,9 @@
     "badge": "EPG Not Loading Fix",
     "tag": "Troubleshooting",
     "readingTime": "6 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro EPG Not Loading: How to Fix It",
+    "desc": "Missing channel guides? Learn how to force-refresh your EPG, fix timezone offsets, and repair broken XMLTV links."
   },
   {
     "category": "setup",
@@ -450,9 +463,9 @@
     "badge": "Multiple Playlists Setup",
     "tag": "Setup",
     "readingTime": "6 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How to Use Multiple Playlists in IPTV Smarters Pro",
+    "desc": "Manage backups and multiple providers easily. Learn how to switch between different IPTV subscriptions within a single app."
   },
   {
     "category": "comparisons",
@@ -463,9 +476,9 @@
     "badge": "Best IPTV Subscriptions",
     "tag": "Comparisons",
     "readingTime": "7 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "Best IPTV Subscriptions That Work With IPTV Smarters Pro",
+    "desc": "What makes a great provider? Learn what features to look for (like catch-up and anti-freeze) when buying an IPTV sub."
   },
   {
     "category": "safety",
@@ -476,9 +489,9 @@
     "badge": "Spot Fake Clone Apps",
     "tag": "Safety",
     "readingTime": "4 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How to Spot Fake IPTV Smarters Pro Apps (Clone Warning)",
+    "desc": "Protect your data. Learn how to identify malicious clone apps on Android and Firestick disguised as IPTV Smarters."
   },
   {
     "category": "devices",
@@ -489,9 +502,9 @@
     "badge": "Official Download Sources",
     "tag": "Devices",
     "readingTime": "5 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro Download: Official Sources by Device",
+    "desc": "Never download malware again. We list the only verified, official download links for Android, Windows, Mac, and iOS."
   },
   {
     "category": "safety",
@@ -502,9 +515,9 @@
     "badge": "APK Safety &amp; Scanning",
     "tag": "Safety",
     "readingTime": "7 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro APK: Is It Safe to Download?",
+    "desc": "Analyzing the safety of third-party APKs. Learn how to scan files and verify signatures before sideloading onto your device."
   },
   {
     "category": "setup",
@@ -515,9 +528,9 @@
     "badge": "Update Latest Version",
     "tag": "Setup",
     "readingTime": "7 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro Update: What's New in the Latest Version",
+    "desc": "Explore the newest UI changes, bug fixes, and performance improvements in the latest release of IPTV Smarters Pro."
   },
   {
     "category": "devices",
@@ -528,9 +541,9 @@
     "badge": "PC &amp; Mac Setup Guide",
     "tag": "Devices",
     "readingTime": "8 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "IPTV Smarters Pro for PC: Windows & Mac Setup (2026)",
+    "desc": "Download and install IPTV Smarters Pro on Windows 10/11 and macOS, then log in with Xtream Codes. A full desktop setup guide with fixes for common playback issues."
   },
   {
     "category": "iptv services",
@@ -541,8 +554,8 @@
     "badge": "Legitimate Provider Checklist",
     "tag": "IPTV Services",
     "readingTime": "7 min",
-    "updatedDate": "",
-    "title": "",
-    "desc": ""
+    "updatedDate": "December 28, 2026",
+    "title": "How to Tell If an IPTV Provider Is Legitimate",
+    "desc": "A practical checklist for evaluating whether an IPTV provider is properly licensed — red flags, what authorized reseller actually means, and how enforcement works."
   }
 ]
