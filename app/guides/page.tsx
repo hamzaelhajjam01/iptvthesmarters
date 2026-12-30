@@ -101,7 +101,7 @@ const guidesJsonLd = {
     {
       '@type': 'ItemList',
       '@id': 'https://thesmartersiptv.com/guides/#itemlist',
-      itemListElement: guidesData.slice(0, 15).map((g, idx) => ({
+      itemListElement: guidesData.map((g, idx) => ({
         '@type': 'ListItem',
         position: idx + 1,
         url: `https://thesmartersiptv.com${g.href}`,

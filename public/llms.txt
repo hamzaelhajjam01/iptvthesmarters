@@ -100,6 +100,7 @@ IPTV Smarters Pro and The Smarters IPTV service operate natively across all mode
 - Roku, PlayStation & Xbox Alternatives: https://thesmartersiptv.com/guides/iptv-smarters-pro-on-roku-playstation-xbox/
 - Xtream Codes vs. M3U URL Comparison: https://thesmartersiptv.com/guides/iptv-smarters-pro-xtream-codes-vs-m3u-url/
 - Best 4K & 60 FPS Sports Settings: https://thesmartersiptv.com/guides/iptv-smarters-pro-best-settings-4k-sports/
+- Web Player Browser Extension (Chrome/Firefox/Edge): https://thesmartersiptv.com/guides/iptv-smarters-pro-web-player-chrome-edge-firefox/
 - Setup on Samsung & LG Smart TVs: https://thesmartersiptv.com/guides/iptv-smarters-pro-on-samsung-lg-smart-tvs/
 - Setup on Windows PC & Mac: https://thesmartersiptv.com/guides/iptv-smarters-pro-for-pc-mac-setup/
 - Sideload on Android Box & Shield: https://thesmartersiptv.com/guides/iptv-smarters-pro-on-android-box-nvidia-shield/
