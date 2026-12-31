@@ -1,5 +1,18 @@
 [
   {
+    "category": "comparisons",
+    "searchTitle": "iptv smarters pro stream format: hls (.m3u8) vs. mpeg-ts (.ts) (2026)",
+    "href": "/guides/iptv-smarters-pro-hls-m3u8-vs-mpegts-ts/",
+    "img": "/assets/images/guides/iptv-smarters-pro-hls-m3u8-vs-mpegts-ts.svg",
+    "alt": "IPTV Smarters Pro guide visual banner for HLS vs MPEG-TS Stream Format",
+    "badge": "HLS vs MPEG-TS",
+    "tag": "Comparisons",
+    "readingTime": "6 min",
+    "updatedDate": "December 31, 2026",
+    "title": "IPTV Smarters Pro Stream Format: HLS (.m3u8) vs. MPEG-TS (.ts) (2026)",
+    "desc": "Compare HLS (.m3u8) vs. MPEG-TS (.ts) stream formats in IPTV Smarters Pro: buffering, channel zapping speed, 4K adaptive bitrate, and which setting to choose."
+  },
+  {
     "category": "devices",
     "searchTitle": "how to use smarters iptv web player on chrome, firefox & edge (2026)",
     "href": "/guides/iptv-smarters-pro-web-player-chrome-edge-firefox/",
